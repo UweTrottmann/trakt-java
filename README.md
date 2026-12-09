@@ -29,6 +29,13 @@ Or for Maven:
   <artifactId>trakt-java</artifactId>
   <version>6.22.0</version>
 </dependency>
+
+<!-- Select between okhttp-android and okhttp-jvm, for Maven projects likely okhttp-jvm. -->
+<dependency>
+    <groupId>com.squareup.okhttp3</groupId>
+    <artifactId>okhttp-jvm</artifactId>
+    <version>5.5.1</version>
+</dependency>
 ```
 
 ### Android

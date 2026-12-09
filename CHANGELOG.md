@@ -2,6 +2,9 @@
 
 ## Next release
 
+* Update OkHttp `4.12.0 -> 5.5.1`. For consuming Maven projects, this requires to add a dependency on `okhttp-jvm`.
+  See the [README](README.md).
+
 ## 6.22.0 - 2026-11-05
 
 * Add new comments methods that accept a language and sort order parameter. The original methods are deprecated.
