@@ -39,16 +39,16 @@
     </scm>
 
     <dependencies>
-        <!-- https://github.com/square/retrofit/blob/master/CHANGELOG.md -->
+        <!-- https://github.com/lysine-dev/retrofit/blob/trunk/CHANGELOG.md -->
         <dependency>
             <groupId>com.squareup.retrofit2</groupId>
             <artifactId>retrofit</artifactId>
-            <version>2.11.0</version>
+            <version>3.0.0</version>
         </dependency>
         <dependency>
             <groupId>com.squareup.retrofit2</groupId>
             <artifactId>converter-gson</artifactId>
-            <version>2.11.0</version>
+            <version>3.0.0</version>
         </dependency>
         <!-- https://lysine.dev/okhttp/changelogs/changelog/ -->
         <dependency>
