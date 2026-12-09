@@ -4,6 +4,7 @@
 
 * Update OkHttp `4.12.0 -> 5.5.1`. For consuming Maven projects, this requires to add a dependency on `okhttp-jvm`.
   See the [README](README.md).
+* Update okio `3.6.0 -> 3.18.2`.
 * Update retrofit `2.11.0 -> 3.0.0`.
 
 ## 6.22.0 - 2026-11-05
