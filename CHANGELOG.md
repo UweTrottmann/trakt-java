@@ -7,6 +7,7 @@
 * Update okio `3.6.0 -> 3.18.2`.
 * Update retrofit `2.11.0 -> 3.0.0`.
 * Update gson `2.11.0 -> 2.15.0`.
+* Update threetenbp `1.6.9 -> 1.7.5`.
 
 ## 6.22.0 - 2026-11-05
 
